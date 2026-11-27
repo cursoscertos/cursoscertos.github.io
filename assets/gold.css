@@ -55,3 +55,5 @@ b,strong{color:#fff}
 .bar{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(8,8,8,.94);border-top:1px solid rgba(214,174,82,.4);z-index:50}
 .bar .cta{margin:0 auto;padding:15px;font-size:.98rem}
 @media(min-width:760px){h1{font-size:2.5rem}h2{font-size:2.1rem}.cards{grid-template-columns:1fr 1fr}.bar{display:none}.ft{padding-bottom:30px}}
+.mods{display:grid;gap:8px;margin-top:18px}
+.mods img{border-radius:6px;border:1px solid rgba(214,174,82,.25)}

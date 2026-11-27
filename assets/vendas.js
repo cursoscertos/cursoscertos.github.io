@@ -68,7 +68,7 @@
   var principal = d.querySelector('.cta.main');
   if (barra && principal) {
     new IntersectionObserver(function (e) {
-      barra.classList.toggle('on', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+      barra.classList.toggle('on', !e[0].isIntersecting);
     }).observe(principal);
   }
 
